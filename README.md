@@ -39,6 +39,7 @@
 | [0088-merge-sorted-array](https://github.com/mrsajib07/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mrsajib07/Leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/mrsajib07/Leetcode-solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/mrsajib07/Leetcode-solution/tree/master/0242-valid-anagram) |
 | [1552-magnetic-force-between-two-balls](https://github.com/mrsajib07/Leetcode-solution/tree/master/1552-magnetic-force-between-two-balls) |
 ## Depth-First Search
 |  |
@@ -55,6 +56,7 @@
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/mrsajib07/Leetcode-solution/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/mrsajib07/Leetcode-solution/tree/master/0402-remove-k-digits) |
 ## Stack
 |  |
@@ -78,6 +80,7 @@
 | ------- |
 | [0202-happy-number](https://github.com/mrsajib07/Leetcode-solution/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/mrsajib07/Leetcode-solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/mrsajib07/Leetcode-solution/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
